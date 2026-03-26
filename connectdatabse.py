@@ -7,7 +7,7 @@ try:
         user="root",
         password="",
         database="saloon_database",
-        port=3306                      
+        port=3307                      
     )
 
     if conn.is_connected():
